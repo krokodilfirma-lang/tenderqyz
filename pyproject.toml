@@ -1,0 +1,19 @@
+[project]
+name = "tenderqyz"
+version = "0.1.0"
+description = "TenderQyz — ИИ-агент по госзакупкам для женщин-предпринимательниц Казахстана"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=2.19,<3",
+    "aiogram>=3.34,<4",
+    "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+tenderqyz = ["system_prompt.md", "sources/demo_lots.json"]
